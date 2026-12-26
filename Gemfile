@@ -11,13 +11,15 @@ if use_local_nanoc
   gem 'nanoc-core', path: local_nanoc_path.join('nanoc-core')
 
   group 'nanoc' do # automatically required by Nanoc
-    gem 'nanoc-live', path: local_nanoc_path.join('nanoc-live')
+    # disabled until `eventmachine` has is compatible with Ruby 4.1
+    # gem 'nanoc-live', path: local_nanoc_path.join('nanoc-live')
   end
 else
   gem 'nanoc', '~> 4.12', '>= 4.12.14'
 
   group 'nanoc' do # automatically required by Nanoc
-    gem 'nanoc-live', '~> 1.0'
+    # disabled until `eventmachine` has is compatible with Ruby 4.1
+    # gem 'nanoc-live', '~> 1.0'
   end
 end
 
