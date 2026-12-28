@@ -84,6 +84,7 @@ RewriteCond %{HTTP_HOST} ^(?:www\.)?nanoc\.app$ [NC]
 RewriteRule ^(.*)$ https://nanoc.denisdefreyne.com/$1 [R=301,L,NE]
 
 RewriteRule ^doc/?$                                   /about/                             [R=301,L]
+RewriteRule ^docs/?$                                  /doc/tutorial/                      [R=301,L]
 RewriteRule ^docs/basics/?$                           /doc/tutorial/                      [R=301,L]
 RewriteRule ^docs/troubleshooting/?$                  /doc/troubleshooting/               [R=301,L]
 RewriteRule ^docs/api/Nanoc/Filters.html$             /doc/reference/filters/             [R=301,L]
